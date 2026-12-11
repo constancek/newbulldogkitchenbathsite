@@ -65,3 +65,4 @@ Stage: awareness · consideration · decision · post-purchase
 | 52 | 2026-10-26 | A new-looking kitchen in days, not months: what to keep and what to replace | consideration | all | fast kitchen remodel | published | /blog/kitchen-update-in-days/ |
 
 The agent takes the next `planned` row in order unless the stage mix of the last ten `drafted`/`published` rows calls for a different stage; then it takes the next `planned` row of the needed stage. Topics beyond row 12 come from the topic bank in the skill's `references/funnel-stages.md`.
+| 53 | 2026-11-28 | What Cincinnati's hard water does to a tiled shower (written with the Daniel blog skill, review 94/100) | awareness | Linda | hard water shower tile damage | drafted | /blog/cincinnati-hard-water-tiled-shower/ |

@@ -1,7 +1,7 @@
 ---
 title: Regrouting vs. resealing vs. replacing: which one your shower needs
 seoTitle: "Regrout or replace your shower? How to choose"
-date: 2026-07-06
+date: 2026-07-07
 category: Bath
 excerpt: Gray grout can mean a bottle of sealer, a weekend with a grout saw, or a new shower. What each fix does, how long it lasts, and the two checks that tell you which one you need.
 description: Regrout or replace shower: what resealing, regrouting and replacing each fix, how long each lasts, and the checks that tell you which you need.

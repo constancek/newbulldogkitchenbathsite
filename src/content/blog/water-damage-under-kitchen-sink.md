@@ -1,7 +1,7 @@
 ---
 title: The soft floor under your kitchen sink: what a slow leak does to a cabinet
 seoTitle: "Water damage under kitchen sink cabinet: what to check"
-date: 2026-07-03
+date: 2026-07-04
 category: Kitchen
 excerpt: The bottom of the sink cabinet gives under the dish soap and the front edge has puffed up. Where the slow leak comes from, how to find it on a Saturday, and when the cabinet needs replacing.
 description: Water damage under kitchen sink cabinet floors: the four slow leaks behind it, a weekend check, and when to repair or replace the sink base.

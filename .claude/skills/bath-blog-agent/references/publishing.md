@@ -32,7 +32,7 @@ No images in the body: the post's one photo is the header photo named by img.
 
 Rules:
 - Slug: lowercase words joined by hyphens, 3 to 8 words, built from the title. No dates, no stop words at the start.
-- `date`: the planned date from the calendar, YYYY-MM-DD. When the post is merged, the Action replaces a future date with the day it went live, so this only sets the order of drafts in the preview.
+- `date`: the planned date from the calendar, YYYY-MM-DD. When the post is merged, the Action replaces a future date with the day it went live, so this only sets the order of drafts in the preview. Posts are at least 3 days apart: pick a date 3 or more days after the latest post in `src/content/blog/`, and never put two posts closer than that.
 - `img`: always `blog-<slug>`. The build shows a placeholder until the photo exists, so the preview works without it.
 - `photo`: the Pexels search phrase for the one header photo. Five to eight words that describe a picture ("older couple looking at bathroom tile samples"), not the topic. `src/fetch-blog-photo.js` runs in the Action with the `PEXELS_API_KEY` secret, saves the first wide result as `images/blog/blog-<slug>.jpg`, and writes a `photoCredit:` line (photographer and Pexels link) into the post's front matter. Leave that line alone. One photo per post, so never put `![...]` images in the body.
 - No `draft:` line. A post on a branch is a draft; a post on `main` is live. The agent never merges.
