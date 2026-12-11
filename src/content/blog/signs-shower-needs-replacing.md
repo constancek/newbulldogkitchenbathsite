@@ -1,7 +1,7 @@
 ---
 title: Your 20-year-old shower: what fails first, and when to stop fixing it
 seoTitle: "Signs your shower needs replacing: what fails first"
-date: 2026-11-25
+date: 2026-12-08
 category: Bath
 excerpt: Gray grout, a pink caulk line, a dull tile, a soft floor, slow hot water. The order an older shower fails in, how to check each one, and where fixing stops paying.
 description: Signs your shower needs replacing, in the order an older shower fails: grout, caulk, the wall behind the tile, the subfloor and the pipes.

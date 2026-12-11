@@ -1,7 +1,7 @@
 ---
 title: What Cincinnati's hard water does to a tiled shower
 seoTitle: "Cincinnati hard water and shower tile: what 20 years does"
-date: 2026-11-28
+date: 2026-12-11
 category: Bath
 excerpt: White haze on the glass, a shower head that sprays sideways, chalky grout on the bottom row. What Cincinnati's hard water does to a tiled shower over 20 years, and which cleaners make it worse.
 photo: tiled shower with glass door and chrome fixtures

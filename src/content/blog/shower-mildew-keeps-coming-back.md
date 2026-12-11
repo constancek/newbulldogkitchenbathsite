@@ -1,6 +1,6 @@
 ---
 title: Shower mildew that keeps coming back: where it lives
-date: 2026-07-01
+date: 2026-07-14
 category: Bath
 excerpt: You scrub the black spots off on Saturday and they're back by the next month. Mildew that returns is living somewhere your sponge can't reach. Here are the four places to check, and what fixes each one.
 description: Shower mildew keeps coming back when it lives where a sponge can't reach: grout pores, caulk, the wall behind the tile, or a room that never dries.
